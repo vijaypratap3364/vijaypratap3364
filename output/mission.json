@@ -4,10 +4,10 @@
   "activeDays": 63,
   "selectedTargets": 24,
   "routeStops": 24,
-  "routeSteps": 121,
+  "routeSteps": 119,
   "payloadUnits": 345,
   "returnsToBase": true,
   "heroFormat": "animated-gif",
   "frameDurationMs": 200,
-  "frameCount": 172
+  "frameCount": 171
 }
