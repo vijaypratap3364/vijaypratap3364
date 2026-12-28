@@ -1,7 +1,7 @@
 {
   "username": "vijaypratap3364",
-  "totalContributions": 398,
-  "activeDays": 60,
+  "totalContributions": 395,
+  "activeDays": 59,
   "selectedTargets": 24,
   "routeStops": 24,
   "routeSteps": 145,
@@ -9,5 +9,5 @@
   "returnsToBase": true,
   "heroFormat": "animated-gif",
   "frameDurationMs": 200,
-  "frameCount": 179
+  "frameCount": 178
 }
